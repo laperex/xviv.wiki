@@ -19,7 +19,7 @@ FPGA project controller for Vivado. Drives Xilinx Vivado in non-project mode fro
 
 ## Typical Workflow
 
-``````mermaid
+```mermaid
 graph LR
     %% Define the nodes and their connections
     A[ip-config] --> B[create-ip]
