@@ -19,12 +19,21 @@ FPGA project controller for Vivado. Drives Xilinx Vivado in non-project mode fro
 
 ## Typical Workflow
 
-```
-ip-config  ->  create-ip
-                  ↓
-bd-config  ->  create-bd  ->  edit-bd  ->  generate-bd
-                                              ↓
-                          synth-config  ->  synthesis
+``````mermaid
+graph LR
+    %% Define the nodes and their connections
+    A[ip-config] --> B[create-ip]
+    C[bd-config] --> D[create-bd]
+    B --> D
+    
+    D --> E[edit-bd]
+    E --> F[generate-bd]
+    
+    G[synth-config] --> H[synthesis]
+    F --> H
+    
+    %% Optional: Add some styling to make it look like a block design
+    classDef default fill:#f9f9f9,stroke:#333,stroke-width:2px;
 ```
 
 For simulation:
