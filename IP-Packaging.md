@@ -1,20 +1,20 @@
 # IP Packaging
 
-`xviv` manages the full IP packaging lifecycle — scaffolding, source injection, interface inference, and parameter GUI setup — all driven from a hook TCL file you control.
+`xviv` manages the full IP packaging lifecycle - scaffolding, source injection, interface inference, and parameter GUI setup - all driven from a hook TCL file you control.
 
 ---
 
 ## Workflow
 
 ```
-ip-config  →  edit hook file  →  create-ip
+ip-config  ->  edit hook file  ->  create-ip
                                      ↓
                                   edit-ip   (for future changes)
 ```
 
 ---
 
-## Step 1 — Define the IP in project.toml
+## Step 1 - Define the IP in project.toml
 
 ```toml
 [[ip]]
@@ -28,7 +28,7 @@ hooks   = "scripts/ip/my_ip_1.0.tcl"
 
 ---
 
-## Step 2 — Generate the Hook File
+## Step 2 - Generate the Hook File
 
 ```bash
 xviv ip-config --ip my_ip
@@ -38,7 +38,7 @@ Creates `scripts/ip/my_ip_1.0.tcl` with stubs for all hook procs. The file will 
 
 ---
 
-## Step 3 — Edit the Hook File
+## Step 3 - Edit the Hook File
 
 The hook file exposes five procs called in order during `create-ip`:
 
@@ -63,11 +63,11 @@ proc ipx_add_params         {} {}
 proc ipx_add_memory_map     {} {}
 ```
 
-AXI-Stream and AXI-MM interfaces are inferred automatically — you only need `ipx_infer_bus_interfaces` for other bus standards.
+AXI-Stream and AXI-MM interfaces are inferred automatically - you only need `ipx_infer_bus_interfaces` for other bus standards.
 
 ---
 
-## Step 4 — Package the IP
+## Step 4 - Package the IP
 
 ```bash
 xviv create-ip --ip my_ip
@@ -86,7 +86,7 @@ The IP is now available in the IP repository (`build/ip`) and can be used in Blo
 
 ---
 
-## Step 5 — Edit an Existing IP
+## Step 5 - Edit an Existing IP
 
 To reopen an already-packaged IP in the Vivado GUI:
 

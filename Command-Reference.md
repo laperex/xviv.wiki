@@ -89,7 +89,7 @@ xviv synth-config --top <module>
 
 ### `synthesis`
 
-Run the full implementation flow: synth → place → route → bitstream → XSA.
+Run the full implementation flow: synth -> place -> route -> bitstream -> XSA.
 
 ```bash
 xviv synthesis --top <module>

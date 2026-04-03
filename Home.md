@@ -1,6 +1,6 @@
 # xviv Wiki
 
-FPGA project controller for Vivado. Drives Xilinx Vivado in non-project mode from a single `project.toml` — no GUI clicks, no `.xpr` files, no state drift.
+FPGA project controller for Vivado. Drives Xilinx Vivado in non-project mode from a single `project.toml` - no GUI clicks, no `.xpr` files, no state drift.
 
 ---
 
@@ -20,17 +20,17 @@ FPGA project controller for Vivado. Drives Xilinx Vivado in non-project mode fro
 ## Typical Workflow
 
 ```
-ip-config  →  create-ip
+ip-config  ->  create-ip
                   ↓
-bd-config  →  create-bd  →  edit-bd  →  generate-bd
+bd-config  ->  create-bd  ->  edit-bd  ->  generate-bd
                                               ↓
-                          synth-config  →  synthesis
+                          synth-config  ->  synthesis
 ```
 
 For simulation:
 
 ```
-elaborate  →  open-wdb
+elaborate  ->  open-wdb
                   ↓
             reload-wdb   (after re-running elaborate)
 ```

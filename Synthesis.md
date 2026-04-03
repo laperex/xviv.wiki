@@ -1,13 +1,13 @@
 # Block Design
 
-`xviv` creates and manages Vivado Block Designs from a hook TCL file. The hook lets you build the entire BD programmatically — add IPs, wire connections, configure block properties — or drop into the GUI at any point for interactive work.
+`xviv` creates and manages Vivado Block Designs from a hook TCL file. The hook lets you build the entire BD programmatically - add IPs, wire connections, configure block properties - or drop into the GUI at any point for interactive work.
 
 ---
 
 ## Workflow
 
 ```
-bd-config  →  edit hook file  →  create-bd
+bd-config  ->  edit hook file  ->  create-bd
                                      ↓
                                   edit-bd       (future GUI edits)
                                      ↓
@@ -16,7 +16,7 @@ bd-config  →  edit hook file  →  create-bd
 
 ---
 
-## Step 1 — Define the BD in project.toml
+## Step 1 - Define the BD in project.toml
 
 ```toml
 [[bd]]
@@ -26,7 +26,7 @@ hooks = "scripts/bd/my_bd_1.0.tcl"
 
 ---
 
-## Step 2 — Generate the Hook File
+## Step 2 - Generate the Hook File
 
 ```bash
 xviv bd-config --bd my_bd
@@ -42,7 +42,7 @@ proc bd_design_config { parentCell } {
 
 ---
 
-## Step 3 — Edit the Hook File
+## Step 3 - Edit the Hook File
 
 A typical Zynq PS + custom IP block design:
 
@@ -74,7 +74,7 @@ To open the GUI mid-script for interactive wiring, add `start_gui` inside the pr
 
 ---
 
-## Step 4 — Create the Block Design
+## Step 4 - Create the Block Design
 
 ```bash
 xviv create-bd --bd my_bd
@@ -84,7 +84,7 @@ Vivado creates the BD, calls `bd_design_config`, and saves it to `build/bd/my_bd
 
 ---
 
-## Step 5 — Edit an Existing BD
+## Step 5 - Edit an Existing BD
 
 ```bash
 xviv edit-bd --bd my_bd
@@ -94,7 +94,7 @@ Opens the saved BD file in the Vivado GUI for further editing.
 
 ---
 
-## Step 6 — Generate Output Products and Wrapper
+## Step 6 - Generate Output Products and Wrapper
 
 Once the BD is finalised:
 

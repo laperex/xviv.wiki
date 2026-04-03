@@ -3,8 +3,8 @@
 ## Requirements
 
 - Python 3.11+
-- Xilinx Vivado 2024.1 (other versions likely work — set the path in `project.toml`)
-- `pyslang` — only required for `xviv_wrap_top`, installed automatically
+- Xilinx Vivado 2024.1 (other versions likely work - set the path in `project.toml`)
+- `pyslang` - only required for `xviv_wrap_top`, installed automatically
 
 ---
 
@@ -21,7 +21,7 @@ pip install xviv
 xviv --help
 ```
 
-`.venv/` should be in your `.gitignore` — do not commit it.
+`.venv/` should be in your `.gitignore` - do not commit it.
 
 Always activate the venv before running `xviv`:
 
@@ -58,7 +58,7 @@ git clone https://github.com/you/xviv
 pip install -e ./xviv
 ```
 
-The `-e` flag means editable — changes to the source are reflected immediately without reinstalling.
+The `-e` flag means editable - changes to the source are reflected immediately without reinstalling.
 
 ---
 
@@ -93,7 +93,7 @@ my_project/
 │   ├── ip/                   # Generated IP hooks
 │   ├── bd/                   # Generated BD hooks
 │   └── synth/                # Generated synthesis hooks
-└── build/                    # All outputs — not committed
+└── build/                    # All outputs - not committed
     ├── ip/
     ├── bd/
     └── xviv/

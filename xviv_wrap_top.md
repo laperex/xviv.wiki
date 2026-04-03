@@ -38,7 +38,7 @@ xviv_wrap_top \
 
 ## Example
 
-**Input — `my_ip.sv`:**
+**Input - `my_ip.sv`:**
 
 ```systemverilog
 module my_ip (
@@ -49,7 +49,7 @@ module my_ip (
 );
 ```
 
-**Generated — `my_ip_wrapper.sv`:**
+**Generated - `my_ip_wrapper.sv`:**
 
 ```systemverilog
 module my_ip_wrapper #(

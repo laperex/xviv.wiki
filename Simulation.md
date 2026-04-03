@@ -1,13 +1,13 @@
 # Simulation
 
-`xviv` drives simulation using the standalone Xilinx tools `xvlog`, `xelab`, and `xsim` directly — no Vivado project file required. A named FIFO enables hot-reloading waveforms and snapshots into an already-open xsim window without losing your wave layout.
+`xviv` drives simulation using the standalone Xilinx tools `xvlog`, `xelab`, and `xsim` directly - no Vivado project file required. A named FIFO enables hot-reloading waveforms and snapshots into an already-open xsim window without losing your wave layout.
 
 ---
 
 ## Workflow
 
 ```
-elaborate  ──────────────────────────────→  open-wdb
+elaborate  ──────────────────────────────->  open-wdb
     ↓                                           ↓
 (make changes)                           reload-wdb
     ↓
@@ -89,7 +89,7 @@ The current wave config is saved, the new `.wdb` is loaded, and the config is re
 
 ## Snapshots
 
-A snapshot is the compiled simulation binary produced by `xelab`. You can open it directly in xsim for interactive simulation — useful when you want to control `run` manually in the GUI.
+A snapshot is the compiled simulation binary produced by `xelab`. You can open it directly in xsim for interactive simulation - useful when you want to control `run` manually in the GUI.
 
 ```bash
 # Open the snapshot in xsim GUI
