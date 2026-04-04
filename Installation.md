@@ -36,13 +36,13 @@ source .venv/bin/activate
 To install the latest development version directly from the repo:
 
 ```bash
-pip install git+https://github.com/you/xviv
+pip install git+https://github.com/laperex/xviv
 ```
 
 To pin to a specific commit for reproducibility:
 
 ```bash
-pip install git+https://github.com/you/xviv@abc1234
+pip install git+https://github.com/laperex/xviv@abc1234
 ```
 
 Where `abc1234` is the commit hash. Useful when you don't want surprises from upstream changes mid-project.
@@ -54,7 +54,7 @@ Where `abc1234` is the commit hash. Useful when you don't want surprises from up
 If you are working on `xviv` itself:
 
 ```bash
-git clone https://github.com/you/xviv
+git clone https://github.com/laperex/xviv
 pip install -e ./xviv
 ```
 
@@ -72,7 +72,7 @@ pip install --upgrade xviv
 Or if installed from GitHub:
 
 ```bash
-pip install --upgrade git+https://github.com/you/xviv
+pip install --upgrade git+https://github.com/laperex/xviv
 ```
 
 ---
